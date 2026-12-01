@@ -1,0 +1,629 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>聖誕倒數禮物盒 Advent Gifts｜OneComme 插件</title>
+  <meta name="description" content="聖誕樹下 5 個禮物盒，觀眾留言「戳」一起開箱的 OneComme 直播插件。">
+
+  <!-- 分享預覽（X / Discord / LINE）：準備好 assets/img/illust/ogp.png 後把網址改成正式網址 -->
+  <meta property="og:title" content="聖誕倒數禮物盒 Advent Gifts">
+  <meta property="og:description" content="觀眾留言「戳」，一起打開聖誕樹下的禮物盒。OneComme 直播插件。">
+  <meta property="og:image" content="assets/img/illust/ogp.png">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#fbf4e4">
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎁</text></svg>">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&family=LXGW+WenKai+TC:wght@400;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">跳到主要內容</a>
+
+<!-- ============ Navbar ============ -->
+<header class="site-header" id="siteHeader">
+  <nav class="nav" aria-label="主選單">
+    <a class="nav__brand" href="#top">
+      <span class="nav__brand-icon" aria-hidden="true">🎁</span>
+      <span>Advent Gifts</span>
+    </a>
+    <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="開啟選單">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav__menu" id="navMenu">
+      <li><a href="#top">介紹</a></li>
+      <li><a href="#features">功能</a></li>
+      <li><a href="#install">安裝</a></li>
+      <li><a href="#settings">設定</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#license">條款</a></li>
+      <li><a href="#contact">聯絡</a></li>
+      <li class="nav__cta-item"><a class="btn btn--small btn--red" data-config-href="downloadUrl" href="#install">下載</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- ============ 1. Hero ============ -->
+<section class="hero" id="top">
+  <div class="snow" aria-hidden="true"></div>
+  <div class="container hero__inner">
+    <div class="hero__text">
+      <p class="hero__eyebrow">OneComme 直播插件</p>
+      <!-- 有手寫 Logo 圖後：把 h1 裡的文字換成 <img src="assets/img/illust/logo.png" alt="聖誕倒數禮物盒 Advent Gifts"> -->
+      <h1 class="hero__title">
+        <span class="hero__title-main">聖誕倒數禮物盒</span>
+        <span class="hero__title-sub">Advent Gifts</span>
+      </h1>
+      <p class="hero__lead">觀眾留言「戳」，一起打開聖誕樹下的禮物盒。</p>
+      <div class="hero__actions">
+        <a class="btn btn--red btn--big" data-config-href="downloadUrl" href="#install">
+          <span aria-hidden="true">⬇</span> 免費下載
+        </a>
+        <a class="btn btn--ghost" href="#install">看怎麼安裝</a>
+      </div>
+      <ul class="hero__meta">
+        <li><span data-config-text="version">v1.0</span></li>
+        <li>YouTube・Twitch</li>
+        <li>Windows</li>
+      </ul>
+    </div>
+
+    <div class="hero__visual">
+      <figure class="media media--frame" style="--ar: 880 / 1220" data-label="hero-loop.webm（880×1220 聖誕樹畫面，循環）">
+        <video muted loop playsinline preload="none" data-autoplay poster="assets/poster/hero-loop.webp">
+          <source data-src="assets/video/hero-loop.webm" type="video/webm">
+          <source data-src="assets/video/hero-loop.mp4" type="video/mp4">
+        </video>
+      </figure>
+      <!-- 角色插畫：assets/img/illust/mascot-hero.png -->
+      <img class="hero__mascot" src="assets/img/illust/mascot-hero.png" alt="" aria-hidden="true" data-optional>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 2. 功能特色 ============ -->
+<section class="section" id="features">
+  <div class="container">
+    <header class="section__head">
+      <p class="section__kicker">Features</p>
+      <h2 class="section__title">功能特色</h2>
+      <p class="section__desc">不用寫程式，放進 OneComme、加到 OBS，就能跟觀眾一起倒數到聖誕節。</p>
+    </header>
+
+    <div class="feature-grid">
+      <article class="card feature">
+        <figure class="media" style="--ar: 4 / 3" data-label="feat-poke.webm（留言戳→計數增加）">
+          <video muted loop playsinline preload="none" data-autoplay poster="assets/poster/feat-poke.webp">
+            <source data-src="assets/video/feat-poke.webm" type="video/webm">
+            <source data-src="assets/video/feat-poke.mp4" type="video/mp4">
+          </video>
+        </figure>
+        <h3 class="feature__title"><span class="feature__icon" aria-hidden="true">💬</span>留言「戳」就能累積</h3>
+        <p>觀眾留言含有「戳、poke、🎁、拆」就算一次，關鍵字可以自己改。預設每人每個盒子只算一次，不怕洗版。</p>
+      </article>
+
+      <article class="card feature">
+        <figure class="media" style="--ar: 4 / 3" data-label="feat-open.webm（達標→盒蓋飛走→卡片）">
+          <video muted loop playsinline preload="none" data-autoplay poster="assets/poster/feat-open.webp">
+            <source data-src="assets/video/feat-open.webm" type="video/webm">
+            <source data-src="assets/video/feat-open.mp4" type="video/mp4">
+          </video>
+        </figure>
+        <h3 class="feature__title"><span class="feature__icon" aria-hidden="true">🎁</span>人數到了就開箱</h3>
+        <p>戳的人越多盒子晃得越厲害，達標後盒蓋飛走、彩帶灑出，再跳出今天的禮物卡片。</p>
+      </article>
+
+      <article class="card feature">
+        <figure class="media" style="--ar: 4 / 3" data-label="feat-goldkey.webm（SC / 會員觸發金鑰匙）">
+          <video muted loop playsinline preload="none" data-autoplay poster="assets/poster/feat-goldkey.webp">
+            <source data-src="assets/video/feat-goldkey.webm" type="video/webm">
+            <source data-src="assets/video/feat-goldkey.mp4" type="video/mp4">
+          </video>
+        </figure>
+        <h3 class="feature__title"><span class="feature__icon" aria-hidden="true">🔑</span>金鑰匙</h3>
+        <p>YouTube SC、新會員，Twitch Bits、訂閱，可以設定成「加 N 戳」或「直接打開」。</p>
+      </article>
+
+      <article class="card feature">
+        <figure class="media" style="--ar: 4 / 3" data-label="feat-console.png（直播控制台截圖）">
+          <img src="assets/img/screens/feat-console.png" alt="直播控制台畫面" loading="lazy">
+        </figure>
+        <h3 class="feature__title"><span class="feature__icon" aria-hidden="true">🎛️</span>直播控制台</h3>
+        <p>封印、手動開啟、今天跳過、一鍵隱藏。可以放進 OBS 停駐視窗，直播中隨時操作。</p>
+      </article>
+
+      <article class="card feature">
+        <figure class="media" style="--ar: 4 / 3" data-label="feat-gift.png（禮物內容設定截圖）">
+          <img src="assets/img/screens/feat-gift.png" alt="禮物內容設定畫面" loading="lazy">
+        </figure>
+        <h3 class="feature__title"><span class="feature__icon" aria-hidden="true">🖼️</span>每天的禮物自己決定</h3>
+        <p>拖進圖片、GIF、透明 WebM 和音效，寫上標題或小任務，5 天各自不同。</p>
+      </article>
+
+      <article class="card feature">
+        <figure class="media" style="--ar: 4 / 3" data-label="feat-memorial.png（完結紀念圖）">
+          <img src="assets/img/screens/feat-memorial.png" alt="用參與者名字畫成的聖誕樹紀念圖" loading="lazy">
+        </figure>
+        <h3 class="feature__title"><span class="feature__icon" aria-hidden="true">🎄</span>完結紀念圖</h3>
+        <p>用來參加的觀眾名字畫成一整棵聖誕樹，可以下載 3072×4096 的高解析圖。<mark class="todo">確認正式版是否已接上真實名單</mark></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3 + 4. 需求環境 & 快速上手 ============ -->
+<section class="section section--alt" id="install">
+  <div class="container">
+    <header class="section__head">
+      <p class="section__kicker">Requirements</p>
+      <h2 class="section__title">使用前確認</h2>
+      <p class="section__desc">下載前先看一下你的環境有沒有符合。</p>
+    </header>
+
+    <div class="req-grid">
+      <div class="card req">
+        <img class="req__icon" src="assets/icons/onecomme.svg" alt="" data-optional>
+        <h3>OneComme</h3>
+        <p class="req__value"><mark class="todo">v?.? 以上</mark></p>
+        <p class="req__note">需要能使用插件（プラグイン）功能的版本</p>
+      </div>
+      <div class="card req">
+        <img class="req__icon" src="assets/icons/obs.svg" alt="" data-optional>
+        <h3>OBS Studio</h3>
+        <p class="req__value"><mark class="todo">v?? 以上</mark></p>
+        <p class="req__note">使用「瀏覽器」來源</p>
+      </div>
+      <div class="card req">
+        <span class="req__emoji" aria-hidden="true">💻</span>
+        <h3>作業系統</h3>
+        <p class="req__value">Windows 10 / 11</p>
+        <p class="req__note">macOS <mark class="todo">待確認</mark></p>
+      </div>
+    </div>
+
+    <div class="card platform-table-wrap">
+      <h3 class="subhead">支援的直播平台</h3>
+      <div class="table-scroll">
+        <table class="table">
+          <thead>
+            <tr><th scope="col">平台</th><th scope="col">留言戳</th><th scope="col">金鑰匙</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">YouTube</th><td class="yes">◎</td><td class="yes">◎ SC・新會員</td></tr>
+            <tr><th scope="row">Twitch</th><td class="yes">◎</td><td class="yes">◎ Bits・訂閱</td></tr>
+            <tr><th scope="row">TwitCasting・niconico 等</th><td class="yes">◎</td><td class="partial">△ 只有付費禮物（金額大於 0）</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">只要 OneComme 收得到留言的平台，「戳」都能用。</p>
+    </div>
+
+    <!-- 快速上手 -->
+    <header class="section__head section__head--sub" id="quickstart">
+      <p class="section__kicker">Quick Start</p>
+      <h2 class="section__title">3 分鐘快速上手</h2>
+    </header>
+
+    <ol class="steps">
+      <li class="step">
+        <div class="step__body">
+          <span class="step__num" aria-hidden="true">1</span>
+          <h3>下載，放進插件資料夾</h3>
+          <p>解壓縮後，把整個 <code>onecomme-advent-gifts</code> 資料夾放到：</p>
+          <div class="copy-line">
+            <code>%APPDATA%\onecomme\plugins\</code>
+            <button class="copy-btn" type="button" data-copy="%APPDATA%\onecomme\plugins\">複製</button>
+          </div>
+          <p class="note">在檔案總管的網址列貼上這段就能直接打開。</p>
+          <a class="btn btn--red" data-config-href="downloadUrl" href="#">⬇ 下載插件 <span data-config-text="version">v1.0</span></a>
+        </div>
+        <figure class="media media--tape" style="--ar: 16 / 10" data-label="step1-plugin-folder.png（資料夾放置位置）">
+          <img src="assets/img/screens/step1-plugin-folder.png" alt="插件資料夾放置位置" loading="lazy">
+        </figure>
+      </li>
+
+      <li class="step">
+        <div class="step__body">
+          <span class="step__num" aria-hidden="true">2</span>
+          <h3>重開 OneComme，打開插件</h3>
+          <p>OneComme 只在啟動時讀取插件。重開後到 <strong>設定 → 插件（プラグイン）</strong>，把「聖誕倒數禮物盒 Advent Gifts」的開關打開。</p>
+        </div>
+        <figure class="media media--tape" style="--ar: 16 / 10" data-label="step2-enable.png（插件開關）">
+          <img src="assets/img/screens/step2-enable.png" alt="OneComme 插件開關" loading="lazy">
+        </figure>
+      </li>
+
+      <li class="step">
+        <div class="step__body">
+          <span class="step__num" aria-hidden="true">3</span>
+          <h3>OBS 加兩個瀏覽器來源</h3>
+          <p>來源 → ＋ →「瀏覽器」，各加一次：</p>
+          <dl class="source-list">
+            <div>
+              <dt>① 聖誕樹畫面 <span class="size">880 × 1220</span></dt>
+              <dd class="copy-line">
+                <code>http://localhost:11180/plugins/onecomme-advent-gifts/overlay.html</code>
+                <button class="copy-btn" type="button" data-copy="http://localhost:11180/plugins/onecomme-advent-gifts/overlay.html">複製</button>
+              </dd>
+            </div>
+            <div>
+              <dt>② 開箱卡片 <span class="size">900 × 900</span></dt>
+              <dd class="copy-line">
+                <code>http://localhost:11180/plugins/onecomme-advent-gifts/card.html</code>
+                <button class="copy-btn" type="button" data-copy="http://localhost:11180/plugins/onecomme-advent-gifts/card.html">複製</button>
+              </dd>
+            </div>
+          </dl>
+          <p class="note">兩個都勾選「透過 OBS 控制音訊」。位置和大小直接在 OBS 裡拖曳縮放。</p>
+        </div>
+        <figure class="media media--tape" style="--ar: 16 / 10" data-label="step3-obs-source.png（OBS 瀏覽器來源設定）">
+          <img src="assets/img/screens/step3-obs-source.png" alt="OBS 瀏覽器來源設定" loading="lazy">
+        </figure>
+      </li>
+
+      <li class="step">
+        <div class="step__body">
+          <span class="step__num" aria-hidden="true">4</span>
+          <h3>打開設定頁，確認已連線</h3>
+          <p>用瀏覽器打開設定頁，左上角出現「✅ 已連線 OneComme」就完成了。</p>
+          <div class="copy-line">
+            <code>http://localhost:11180/plugins/onecomme-advent-gifts/settings.html</code>
+            <button class="copy-btn" type="button" data-copy="http://localhost:11180/plugins/onecomme-advent-gifts/settings.html">複製</button>
+          </div>
+          <p class="tip"><strong>小技巧：</strong>把設定頁加進 OBS「停駐視窗 → 自訂瀏覽器停駐視窗」，直播中就能直接按控制台。</p>
+        </div>
+        <figure class="media media--tape" style="--ar: 16 / 10" data-label="step4-connected.png（已連線畫面）">
+          <img src="assets/img/screens/step4-connected.png" alt="設定頁顯示已連線" loading="lazy">
+        </figure>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ 5. 細節設定 ============ -->
+<section class="section" id="settings">
+  <div class="container">
+    <header class="section__head">
+      <p class="section__kicker">Settings</p>
+      <h2 class="section__title">細節設定教學</h2>
+      <p class="section__desc">改完記得按設定頁右上角的「💾 儲存設定」（或 Ctrl+S），OBS 畫面 1 秒內會自動更新。</p>
+    </header>
+
+    <div class="tabs" data-tabs>
+      <div class="tabs__list" role="tablist" aria-label="設定分類">
+        <button role="tab" id="tab-basic" aria-controls="panel-basic" aria-selected="true">基本設定</button>
+        <button role="tab" id="tab-key" aria-controls="panel-key" aria-selected="false" tabindex="-1">金鑰匙</button>
+        <button role="tab" id="tab-open" aria-controls="panel-open" aria-selected="false" tabindex="-1">開箱方式</button>
+        <button role="tab" id="tab-gift" aria-controls="panel-gift" aria-selected="false" tabindex="-1">禮物內容</button>
+        <button role="tab" id="tab-console" aria-controls="panel-console" aria-selected="false" tabindex="-1">直播控制台</button>
+        <button role="tab" id="tab-preview" aria-controls="panel-preview" aria-selected="false" tabindex="-1">預覽</button>
+      </div>
+
+      <div class="card tabs__panel" role="tabpanel" id="panel-basic" aria-labelledby="tab-basic">
+        <figure class="media" style="--ar: 16 / 10" data-label="settings-basic.png（日期・關鍵字・門檻）">
+          <img src="assets/img/screens/settings-basic.png" alt="基本設定畫面" loading="lazy">
+        </figure>
+        <div class="prose">
+          <h3>日期</h3>
+          <p>預設是 12/20～12/24。改「第 1 天日期」，後面 4 天會自動往後排，也可以每天個別改。</p>
+          <h3>測試模式</h3>
+          <p>勾選後可以假裝今天是排程中的某一天，12 月前就能完整測試。<strong>正式直播前記得取消。</strong></p>
+          <h3>關鍵字與計算方式</h3>
+          <ul>
+            <li>預設 <code>戳, poke, 🎁, 拆</code>，留言「包含」任一個就算。</li>
+            <li><strong>每人每個盒子 1 次</strong>（推薦）或<strong>冷卻模式</strong>（同一人隔 N 秒可再戳）。</li>
+          </ul>
+          <h3>門檻</h3>
+          <p>預設 10 戳，每個盒子可以單獨指定。沒達標也能手動開啟。</p>
+          <h3>排除名單</h3>
+          <p>主播自己、常見機器人（Nightbot、StreamElements…）預設不算，也可以用帳號 ID 個別排除。</p>
+        </div>
+      </div>
+
+      <div class="card tabs__panel" role="tabpanel" id="panel-key" aria-labelledby="tab-key" hidden>
+        <figure class="media" style="--ar: 16 / 10" data-label="settings-goldkey.png（金鑰匙設定）">
+          <img src="assets/img/screens/settings-goldkey.png" alt="金鑰匙設定畫面" loading="lazy">
+        </figure>
+        <div class="prose">
+          <h3>付費互動變成金鑰匙</h3>
+          <p>SC、新會員、Bits、訂閱，可以各自設定：</p>
+          <ul>
+            <li><strong>加 N 戳</strong>：幫今天的盒子推一把</li>
+            <li><strong>直接打開</strong>：一把鑰匙立刻開箱</li>
+          </ul>
+          <h3>封印中、跳過時的付費</h3>
+          <p>預設會記進參與名單，但不加戳、不播動畫。</p>
+        </div>
+      </div>
+
+      <div class="card tabs__panel" role="tabpanel" id="panel-open" aria-labelledby="tab-open" hidden>
+        <figure class="media" style="--ar: 16 / 10" data-label="settings-open.webm 或 .png（盒子等主播打開）">
+          <img src="assets/img/screens/settings-open.png" alt="開箱方式設定畫面" loading="lazy">
+        </figure>
+        <div class="prose">
+          <h3>盒子什麼時候打開</h3>
+          <ul>
+            <li><strong>自動打開</strong>（預設）：達標就開</li>
+            <li><strong>等主播打開</strong>：盒子發亮跳動，顯示「✅ 達標！」，等你在控制台按下去</li>
+          </ul>
+          <h3>卡片什麼時候出現</h3>
+          <ul>
+            <li><strong>自動顯示</strong></li>
+            <li><strong>等主播揭曉</strong>（預設）：盒子上方浮一個 💌，按下才出現卡片</li>
+          </ul>
+          <p>以上是預設值，每一天都能另外設定。</p>
+        </div>
+      </div>
+
+      <div class="card tabs__panel" role="tabpanel" id="panel-gift" aria-labelledby="tab-gift" hidden>
+        <figure class="media" style="--ar: 16 / 10" data-label="settings-gift.png（禮物內容上傳）">
+          <img src="assets/img/screens/settings-gift.png" alt="禮物內容設定畫面" loading="lazy">
+        </figure>
+        <div class="prose">
+          <h3>每一格對應一個盒子</h3>
+          <p>可以拖進圖片、GIF、WebP、SVG、透明 WebM，填標題和文字（小任務也寫這裡），設定解鎖日、需要人數、開箱音效。</p>
+          <h3>檔案建議大小</h3>
+          <div class="table-scroll">
+            <table class="table table--compact">
+              <thead><tr><th scope="col">類型</th><th scope="col">建議</th></tr></thead>
+              <tbody>
+                <tr><td>PNG / WebP / SVG</td><td>長邊 ≤ 1024px、≤ 5MB</td></tr>
+                <tr><td>GIF</td><td>≤ 8MB</td></tr>
+                <tr><td>透明 WebM</td><td>≤ 15MB</td></tr>
+                <tr><td>音效 MP3 / WAV / OGG</td><td>≤ 2MB</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="note">單檔上限 30MB。檔名會自動改成英數字。</p>
+        </div>
+      </div>
+
+      <div class="card tabs__panel" role="tabpanel" id="panel-console" aria-labelledby="tab-console" hidden>
+        <figure class="media" style="--ar: 16 / 10" data-label="settings-console.png（控制台按鈕）">
+          <img src="assets/img/screens/settings-console.png" alt="直播控制台按鈕" loading="lazy">
+        </figure>
+        <div class="prose">
+          <dl class="btn-list">
+            <div><dt>⏳ 待處理</dt><dd>等你打開的盒子、等你揭曉的卡片都列在這裡</dd></div>
+            <div><dt>🔒 封印</dt><dd>連動、唱歌、重要劇情時按下，戳了也不算</dd></div>
+            <div><dt>🎁 手動開啟</dt><dd>一鍵打開今天的盒子</dd></div>
+            <div><dt>⏭ 今天跳過</dt><dd>這場不拆，下一場直播自動補開</dd></div>
+            <div><dt>👁 隱藏</dt><dd>整個插件從畫面淡出</dd></div>
+            <div><dt>+1 戳</dt><dd>主播自己幫忙推一把</dd></div>
+            <div><dt>🧪 測試工具</dt><dd>模擬觀眾戳、SC、新會員、Bits</dd></div>
+          </dl>
+        </div>
+      </div>
+
+      <div class="card tabs__panel" role="tabpanel" id="panel-preview" aria-labelledby="tab-preview" hidden>
+        <figure class="media" style="--ar: 16 / 10" data-label="settings-preview.webm（兩種預覽的差別）">
+          <video muted loop playsinline preload="none" data-autoplay poster="assets/poster/settings-preview.webp">
+            <source data-src="assets/video/settings-preview.webm" type="video/webm">
+            <source data-src="assets/video/settings-preview.mp4" type="video/mp4">
+          </video>
+        </figure>
+        <div class="prose">
+          <h3>設定頁預覽</h3>
+          <p>只在設定頁裡播放，OBS 畫面不會動。改圖、改字時快速看效果。</p>
+          <h3>OBS 預覽</h3>
+          <p>直接在 OBS 畫面播放，<strong>直播中觀眾也會看到</strong>。適合開台前確認位置和音量。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 6. FAQ ============ -->
+<section class="section section--alt" id="faq">
+  <div class="container container--narrow">
+    <header class="section__head">
+      <p class="section__kicker">FAQ</p>
+      <h2 class="section__title">常見問題</h2>
+    </header>
+
+    <!-- 同一個 name="faq" → 打開一個，其他自動收起 -->
+    <div class="faq">
+      <details name="faq" class="faq__item">
+        <summary>打開網址顯示「Notfound plugin」</summary>
+        <div class="faq__body">
+          <p>插件還沒啟用。請確認資料夾放對位置（<code>plugins\onecomme-advent-gifts\plugin.js</code>），重開 OneComme，再到「設定 → 插件」打開開關。</p>
+        </div>
+      </details>
+
+      <details name="faq" class="faq__item">
+        <summary>觀眾留言「戳」沒有反應</summary>
+        <div class="faq__body">
+          <p>依序檢查：</p>
+          <ul>
+            <li>是不是按了「🔒 封印」或「⏭ 今天跳過」</li>
+            <li>今天有沒有已解鎖的盒子（看日期設定、測試模式是否還勾著）</li>
+            <li>同一個人是不是已經戳過（每人每盒只算一次）</li>
+            <li>對方是不是在排除名單裡</li>
+          </ul>
+        </div>
+      </details>
+
+      <details name="faq" class="faq__item">
+        <summary>12 月還沒到，可以先測試嗎？</summary>
+        <div class="faq__body">
+          <p>可以。設定頁勾選「測試模式」，選排程中的某一天，再用「🧪 測試工具」模擬觀眾戳。測完記得按「全部進度歸零」並取消測試模式。</p>
+        </div>
+      </details>
+
+      <details name="faq" class="faq__item">
+        <summary>我改過 OneComme 的連接埠</summary>
+        <div class="faq__body">
+          <p>網址裡的 <code>11180</code> 換成你設定的連接埠就好。</p>
+        </div>
+      </details>
+
+      <details name="faq" class="faq__item">
+        <summary>更新插件會不會把設定和進度弄不見？</summary>
+        <div class="faq__body">
+          <p>只要<strong>不要刪掉整個資料夾</strong>就不會。更新時只覆蓋程式檔，保留 <code>state.json</code>、<code>uploads/</code>、<code>data/</code> 這三個。換電腦時也是複製這三個過去。</p>
+        </div>
+      </details>
+
+      <details name="faq" class="faq__item">
+        <summary>上傳檔案失敗</summary>
+        <div class="faq__body">
+          <p>OBS 停駐視窗有時不支援拖曳，請改用 Chrome 或 Edge 打開設定頁。還是不行的話，把檔案直接複製到 <code>onecomme-advent-gifts\uploads\</code>，再在路徑欄位填 <code>uploads/檔名.png</code>。</p>
+        </div>
+      </details>
+
+      <details name="faq" class="faq__item">
+        <summary>沒開 OneComme 也能看畫面嗎？</summary>
+        <div class="faq__body">
+          <p>可以。直接用 Chrome 雙擊打開 <code>settings.html</code> 和 <code>overlay.html</code>，會進入離線測試模式，適合給繪師或朋友看效果。</p>
+        </div>
+      </details>
+
+      <details name="faq" class="faq__item">
+        <summary>可以在有營利的頻道使用嗎？</summary>
+        <div class="faq__body">
+          <p>請看下方的<a href="#license">使用條款</a>。</p>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 7. 使用條款 ============ -->
+<section class="section" id="license">
+  <div class="container container--narrow">
+    <header class="section__head">
+      <p class="section__kicker">Terms of Use</p>
+      <h2 class="section__title">使用條款</h2>
+      <p class="section__desc"><mark class="todo">以下是範本，請依實際授權內容修改</mark></p>
+    </header>
+
+    <div class="terms">
+      <div class="card terms__col terms__col--ok">
+        <h3><span aria-hidden="true">⭕</span> 可以</h3>
+        <ul>
+          <li>在個人直播中使用（含已開啟收益的頻道）</li>
+          <li>把直播畫面剪成精華、存檔上傳</li>
+          <li>換上自己準備的禮物圖片、影片、音效</li>
+          <li>調整位置、大小、文字等設定</li>
+        </ul>
+      </div>
+      <div class="card terms__col terms__col--ng">
+        <h3><span aria-hidden="true">❌</span> 不可以</h3>
+        <ul>
+          <li>再次散布、轉售插件本體或其中的素材</li>
+          <li>把插畫素材拿去插件以外的用途（頭像、周邊、縮圖等）</li>
+          <li>宣稱是自己製作的</li>
+          <li>將插畫素材用於 AI 學習</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card terms__extra">
+      <h3>其他</h3>
+      <ul>
+        <li>企業或團體使用、商業合作，請先<a href="#contact">聯絡我們</a>。</li>
+        <li>使用本插件造成的任何損失，製作者不負任何責任。</li>
+        <li>條款可能會更新，以本頁最新內容為準。</li>
+      </ul>
+      <p class="note">最後更新：<mark class="todo">2026-12-01</mark></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 8. Bug 回報 + 製作群 ============ -->
+<section class="section section--alt" id="contact">
+  <div class="container">
+    <header class="section__head">
+      <p class="section__kicker">Report</p>
+      <h2 class="section__title">問題回報</h2>
+      <p class="section__desc">遇到問題或有建議，歡迎告訴我們！</p>
+    </header>
+
+    <div class="report">
+      <div class="card report__main">
+        <img class="report__mascot" src="assets/img/illust/mascot-oops.png" alt="" aria-hidden="true" data-optional>
+        <h3 class="subhead">選一個方式聯絡</h3>
+        <div class="report__actions">
+          <a class="btn btn--green" data-config-href="formUrl" href="#" target="_blank" rel="noopener">📝 填寫 Google 表單</a>
+          <a class="btn btn--ghost" id="mailBtn" href="#">✉️ 寄 Email</a>
+        </div>
+        <p class="note">Email：<span data-config-text="email">your-email@example.com</span></p>
+      </div>
+
+      <div class="card report__checklist">
+        <h3 class="subhead">回報時附上這些，會更快找到問題</h3>
+        <ul class="checklist">
+          <li>插件版本（設定頁上方）</li>
+          <li>OneComme 版本、OBS 版本</li>
+          <li>直播平台（YouTube / Twitch…）</li>
+          <li>發生了什麼、怎麼重現</li>
+          <li>畫面截圖或錄影</li>
+        </ul>
+        <button class="btn btn--small btn--ghost" type="button" id="copyTemplate">複製回報範本</button>
+      </div>
+    </div>
+
+    <!-- 製作群 -->
+    <header class="section__head section__head--sub" id="credits">
+      <p class="section__kicker">Credits</p>
+      <h2 class="section__title">製作群</h2>
+    </header>
+
+    <!-- 複製一個 .member 就能新增成員 -->
+    <ul class="members">
+      <li class="card member">
+        <figure class="media media--round" style="--ar: 1 / 1" data-label="avatar">
+          <img src="assets/img/illust/avatar-illustrator.png" alt="" loading="lazy">
+        </figure>
+        <p class="member__role">插畫</p>
+        <h3 class="member__name"><mark class="todo">兔棲</mark></h3>
+        <p class="member__bio">聖誕樹、禮物盒、卡片框所有插畫。</p>
+        <ul class="member__links">
+          <li><a href="#" target="_blank" rel="noopener">X</a></li>
+          <li><a href="#" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="#" target="_blank" rel="noopener">網站</a></li>
+        </ul>
+      </li>
+      <li class="card member">
+        <figure class="media media--round" style="--ar: 1 / 1" data-label="avatar">
+          <img src="assets/img/illust/avatar-developer.png" alt="" loading="lazy">
+        </figure>
+        <p class="member__role">程式</p>
+        <h3 class="member__name"><mark class="todo">名字</mark></h3>
+        <p class="member__bio">插件程式、設定頁、這個網站。</p>
+        <ul class="member__links">
+          <li><a href="#" target="_blank" rel="noopener">X</a></li>
+          <li><a href="#" target="_blank" rel="noopener">網站</a></li>
+        </ul>
+      </li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <p class="site-footer__brand">🎁 聖誕倒數禮物盒 Advent Gifts</p>
+    <ul class="site-footer__links">
+      <li><a href="#license">使用條款</a></li>
+      <li><a href="#contact">問題回報</a></li>
+      <li><a href="#credits">製作群</a></li>
+    </ul>
+    <p class="site-footer__note">OneComme、OBS Studio 及各平台名稱為其所有者之商標。<br>© 2026 Advent Gifts</p>
+  </div>
+</footer>
+
+<a class="to-top" href="#top" aria-label="回到頂端">▲</a>
+
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
