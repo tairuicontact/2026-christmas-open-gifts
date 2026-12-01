@@ -3,16 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>聖誕倒數禮物盒 Advent Gifts｜OneComme 插件</title>
+  <title>聖誕倒數禮物盒 Christmas Gifts｜OneComme 插件</title>
   <meta name="description" content="聖誕樹下 5 個禮物盒，觀眾留言「戳」一起開箱的 OneComme 直播插件。">
 
   <!-- 分享預覽（X / Discord / LINE）：準備好 assets/img/illust/ogp.png 後把網址改成正式網址 -->
-  <meta property="og:title" content="聖誕倒數禮物盒 Advent Gifts">
+  <meta property="og:title" content="聖誕倒數禮物盒 Christmas Gifts">
   <meta property="og:description" content="觀眾留言「戳」，一起打開聖誕樹下的禮物盒。OneComme 直播插件。">
   <meta property="og:image" content="assets/img/illust/ogp.png">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#fbf4e4">
+  <meta name="theme-color" content="#1f2b47">
+  <!-- 先套用上次選的配色，避免頁面先閃一下深藍再變粉色 -->
+  <script>try { if (localStorage.getItem("theme") === "pink") document.documentElement.dataset.theme = "pink"; } catch (e) {}</script>
 
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎁</text></svg>">
 
@@ -30,11 +32,8 @@
   <nav class="nav" aria-label="主選單">
     <a class="nav__brand" href="#top">
       <span class="nav__brand-icon" aria-hidden="true">🎁</span>
-      <span>Advent Gifts</span>
+      <span>Christmas Gifts</span>
     </a>
-    <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="開啟選單">
-      <span></span><span></span><span></span>
-    </button>
     <ul class="nav__menu" id="navMenu">
       <li><a href="#top">介紹</a></li>
       <li><a href="#features">功能</a></li>
@@ -45,6 +44,12 @@
       <li><a href="#contact">聯絡</a></li>
       <li class="nav__cta-item"><a class="btn btn--small btn--red" data-config-href="downloadUrl" href="#install">下載</a></li>
     </ul>
+    <div class="nav__tools">
+      <button class="theme-toggle" id="themeToggle" type="button">🌸 粉色</button>
+      <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="開啟選單">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
   </nav>
 </header>
 
@@ -52,14 +57,13 @@
 
 <!-- ============ 1. Hero ============ -->
 <section class="hero" id="top">
-  <div class="snow" aria-hidden="true"></div>
   <div class="container hero__inner">
     <div class="hero__text">
       <p class="hero__eyebrow">OneComme 直播插件</p>
-      <!-- 有手寫 Logo 圖後：把 h1 裡的文字換成 <img src="assets/img/illust/logo.png" alt="聖誕倒數禮物盒 Advent Gifts"> -->
+      <!-- 有手寫 Logo 圖後：把 h1 裡的文字換成 <img src="assets/img/illust/logo.png" alt="聖誕倒數禮物盒 Christmas Gifts"> -->
       <h1 class="hero__title">
-        <span class="hero__title-main">聖誕倒數禮物盒</span>
-        <span class="hero__title-sub">Advent Gifts</span>
+        <span class="hero__title-main" aria-label="聖誕倒數禮物盒"><span class="ch" aria-hidden="true">聖</span><span class="ch" aria-hidden="true">誕</span><span class="ch" aria-hidden="true">倒</span><span class="ch" aria-hidden="true">數</span><span class="ch" aria-hidden="true">禮</span><span class="ch" aria-hidden="true">物</span><span class="ch" aria-hidden="true">盒</span></span>
+        <span class="hero__title-sub">Christmas Gifts</span>
       </h1>
       <p class="hero__lead">觀眾留言「戳」，一起打開聖誕樹下的禮物盒。</p>
       <div class="hero__actions">
@@ -152,7 +156,7 @@
           <img src="assets/img/screens/feat-memorial.png" alt="用參與者名字畫成的聖誕樹紀念圖" loading="lazy">
         </figure>
         <h3 class="feature__title"><span class="feature__icon" aria-hidden="true">🎄</span>完結紀念圖</h3>
-        <p>用來參加的觀眾名字畫成一整棵聖誕樹，可以下載 3072×4096 的高解析圖。<mark class="todo">確認正式版是否已接上真實名單</mark></p>
+        <p>用來參加的觀眾名字畫成一整棵聖誕樹，可以下載 3072×4096 的高解析圖。</p>
       </article>
     </div>
   </div>
@@ -171,20 +175,20 @@
       <div class="card req">
         <img class="req__icon" src="assets/icons/onecomme.svg" alt="" data-optional>
         <h3>OneComme</h3>
-        <p class="req__value"><mark class="todo">v?.? 以上</mark></p>
-        <p class="req__note">需要能使用插件（プラグイン）功能的版本</p>
+        <p class="req__value">9.0.2 以上</p>
+        <p class="req__note">以 9.0.2 開發測試，更舊的版本未經測試</p>
       </div>
       <div class="card req">
         <img class="req__icon" src="assets/icons/obs.svg" alt="" data-optional>
         <h3>OBS Studio</h3>
-        <p class="req__value"><mark class="todo">v?? 以上</mark></p>
-        <p class="req__note">使用「瀏覽器」來源</p>
+        <p class="req__value">32.2.2 以上</p>
+        <p class="req__note">以 32.2.2 開發測試，使用「瀏覽器」來源</p>
       </div>
       <div class="card req">
         <span class="req__emoji" aria-hidden="true">💻</span>
         <h3>作業系統</h3>
-        <p class="req__value">Windows 10 / 11</p>
-        <p class="req__note">macOS <mark class="todo">待確認</mark></p>
+        <p class="req__value">Windows</p>
+        <p class="req__note">macOS 未經測試</p>
       </div>
     </div>
 
@@ -233,7 +237,7 @@
         <div class="step__body">
           <span class="step__num" aria-hidden="true">2</span>
           <h3>重開 OneComme，打開插件</h3>
-          <p>OneComme 只在啟動時讀取插件。重開後到 <strong>設定 → 插件（プラグイン）</strong>，把「聖誕倒數禮物盒 Advent Gifts」的開關打開。</p>
+          <p>OneComme 只在啟動時讀取插件。重開後到 <strong>設定 → 插件（プラグイン）</strong>，把「聖誕倒數禮物盒 Christmas Gifts」的開關打開。</p>
         </div>
         <figure class="media media--tape" style="--ar: 16 / 10" data-label="step2-enable.png（插件開關）">
           <img src="assets/img/screens/step2-enable.png" alt="OneComme 插件開關" loading="lazy">
@@ -486,9 +490,16 @@
       </details>
 
       <details name="faq" class="faq__item">
+        <summary>聖誕樹畫面可以客製嗎？</summary>
+        <div class="faq__body">
+          <p>可以！聖誕樹畫面有客製需求，歡迎找繪師兔棲TOSUI洽談，聯絡方式在下方的<a href="#credits">製作群</a>。</p>
+        </div>
+      </details>
+
+      <details name="faq" class="faq__item">
         <summary>可以在有營利的頻道使用嗎？</summary>
         <div class="faq__body">
-          <p>請看下方的<a href="#license">使用條款</a>。</p>
+          <p>可以，已開啟收益的個人頻道也能使用。企業勢、團體在直播中使用也不需要事先聯絡。詳細請看下方的<a href="#license">使用條款</a>。</p>
         </div>
       </details>
     </div>
@@ -501,7 +512,7 @@
     <header class="section__head">
       <p class="section__kicker">Terms of Use</p>
       <h2 class="section__title">使用條款</h2>
-      <p class="section__desc"><mark class="todo">以下是範本，請依實際授權內容修改</mark></p>
+      <p class="section__desc">使用前請花一分鐘看一下，有不確定的地方歡迎先<a href="#contact">聯絡我們</a>。</p>
     </header>
 
     <div class="terms">
@@ -509,18 +520,22 @@
         <h3><span aria-hidden="true">⭕</span> 可以</h3>
         <ul>
           <li>在個人直播中使用（含已開啟收益的頻道）</li>
-          <li>把直播畫面剪成精華、存檔上傳</li>
-          <li>換上自己準備的禮物圖片、影片、音效</li>
-          <li>調整位置、大小、文字等設定</li>
+          <li>把直播剪成精華、上傳影片檔案</li>
+          <li>換上自己準備的禮物圖片、影片、音效
+            <small class="terms__sub">※ 自行準備的素材，版權與本插件製作者無關，製作者也不負任何責任</small>
+          </li>
+          <li>調整位置、大小等各項設定</li>
         </ul>
       </div>
       <div class="card terms__col terms__col--ng">
         <h3><span aria-hidden="true">❌</span> 不可以</h3>
         <ul>
-          <li>再次散布、轉售插件本體或其中的素材</li>
-          <li>把插畫素材拿去插件以外的用途（頭像、周邊、縮圖等）</li>
+          <li>再次販售、轉售插件或素材</li>
+          <li>把本插件交給 AI 套用、開發成客製化版本</li>
+          <li>把插圖丟進 AI 使用或學習
+            <small class="terms__sub">※ 所有插圖的版權、著作權皆屬繪師所有</small>
+          </li>
           <li>宣稱是自己製作的</li>
-          <li>將插畫素材用於 AI 學習</li>
         </ul>
       </div>
     </div>
@@ -528,12 +543,31 @@
     <div class="card terms__extra">
       <h3>其他</h3>
       <ul>
-        <li>企業或團體使用、商業合作，請先<a href="#contact">聯絡我們</a>。</li>
-        <li>使用本插件造成的任何損失，製作者不負任何責任。</li>
+        <li>企業勢、團體在直播中使用，不需要事先聯絡；若想在直播以外的地方使用，請先<a href="#contact">聯絡我們</a>。</li>
+        <li>本插件為免費釋出。使用中遇到的任何損失（例如參與人員紀錄不準確等），製作者不負任何責任。</li>
+        <li>有不確定、模糊的地方，請先和我們聯絡確認。</li>
         <li>條款可能會更新，以本頁最新內容為準。</li>
       </ul>
-      <p class="note">最後更新：<mark class="todo">2026-12-01</mark></p>
     </div>
+
+    <div class="card terms__extra terms__about">
+      <h3><span aria-hidden="true">🤝</span> 關於製作方式與隱私</h3>
+      <ul>
+        <li>本插件的程式與本網站，由泰瑞與 AI 協力合作開發完成；<br>插圖則全部由兔棲（TOSUI）繪師親手繪製。</li>
+        <li>所有紀錄檔案（設定、進度、參與名單）都只儲存在使用者自己的電腦裡，製作者不會取得任何資訊、Email 等資料。</li>
+        <li>如有任何疑慮，歡迎自行打開程式碼檢查。</li>
+      </ul>
+    </div>
+
+    <div class="card terms__extra terms__love">
+      <h3><span aria-hidden="true">💌</span> 一點小小的請求</h3>
+      <ul>
+        <li>直播中如果喜歡，非常歡迎提到我們，我們會非常開心！</li>
+        <li>在 X 上發文時，也非常歡迎 tag 製作者（<a href="https://x.com/kaika_tosui" target="_blank" rel="noopener">@kaika_tosui</a>、<a href="https://x.com/tairuicontact" target="_blank" rel="noopener">@tairuicontact</a>），讓我們知道有人喜歡這份創作。</li>
+      </ul>
+    </div>
+
+    <p class="terms__updated">最後更新：2026-12-01</p>
   </div>
 </section>
 
@@ -549,12 +583,14 @@
     <div class="report">
       <div class="card report__main">
         <img class="report__mascot" src="assets/img/illust/mascot-oops.png" alt="" aria-hidden="true" data-optional>
-        <h3 class="subhead">選一個方式聯絡</h3>
+        <h3 class="subhead">聯絡方式</h3>
         <div class="report__actions">
-          <a class="btn btn--green" data-config-href="formUrl" href="#" target="_blank" rel="noopener">📝 填寫 Google 表單</a>
+          <a class="btn btn--green" data-config-href="formUrl" data-pending-text="📝 Google 表單（準備中）" href="#" target="_blank" rel="noopener">📝 填寫 Google 表單</a>
           <a class="btn btn--ghost" id="mailBtn" href="#">✉️ 寄 Email</a>
         </div>
-        <p class="note">Email：<span data-config-text="email">your-email@example.com</span></p>
+        <p class="note">Email：<span data-config-text="email"></span></p>
+        <p class="note">按下「寄 Email」會自動帶入回報範本，照著填就可以了。</p>
+        <p class="report__reply">Email 是泰瑞的信箱，會由泰瑞親自查閱後回覆。<br>因為泰瑞也有個人生活與工作，可能沒辦法即時回覆，還請耐心等候</p>
       </div>
 
       <div class="card report__checklist">
@@ -580,27 +616,27 @@
     <ul class="members">
       <li class="card member">
         <figure class="media media--round" style="--ar: 1 / 1" data-label="avatar">
-          <img src="assets/img/illust/avatar-illustrator.png" alt="" loading="lazy">
+          <img src="assets/img/illust/avatar-tosui.png" alt="" loading="lazy">
         </figure>
         <p class="member__role">插畫</p>
-        <h3 class="member__name"><mark class="todo">兔棲</mark></h3>
+        <h3 class="member__name">兔棲TOSUI</h3>
         <p class="member__bio">聖誕樹、禮物盒、卡片框所有插畫。</p>
+        <p class="member__note">🎨 聖誕樹畫面有客製需求，歡迎找兔棲TOSUI洽談！</p>
         <ul class="member__links">
-          <li><a href="#" target="_blank" rel="noopener">X</a></li>
-          <li><a href="#" target="_blank" rel="noopener">YouTube</a></li>
-          <li><a href="#" target="_blank" rel="noopener">網站</a></li>
+          <li><a href="https://x.com/kaika_tosui" target="_blank" rel="noopener">X</a></li>
+          <li><a href="https://kaikatosui.wixsite.com/kaikatosui" target="_blank" rel="noopener">網站</a></li>
         </ul>
       </li>
       <li class="card member">
         <figure class="media media--round" style="--ar: 1 / 1" data-label="avatar">
-          <img src="assets/img/illust/avatar-developer.png" alt="" loading="lazy">
+          <img src="assets/img/illust/avatar-tairui.png" alt="" loading="lazy">
         </figure>
         <p class="member__role">程式</p>
-        <h3 class="member__name"><mark class="todo">名字</mark></h3>
+        <h3 class="member__name">泰瑞</h3>
         <p class="member__bio">插件程式、設定頁、這個網站。</p>
         <ul class="member__links">
-          <li><a href="#" target="_blank" rel="noopener">X</a></li>
-          <li><a href="#" target="_blank" rel="noopener">網站</a></li>
+          <li><a href="https://x.com/tairuicontact" target="_blank" rel="noopener">X</a></li>
+          <li><a href="mailto:tairui.contact@gmail.com">Email</a></li>
         </ul>
       </li>
     </ul>
@@ -611,19 +647,23 @@
 
 <footer class="site-footer">
   <div class="container site-footer__inner">
-    <p class="site-footer__brand">🎁 聖誕倒數禮物盒 Advent Gifts</p>
+    <p class="site-footer__brand">🎁 聖誕倒數禮物盒</p>
     <ul class="site-footer__links">
       <li><a href="#license">使用條款</a></li>
       <li><a href="#contact">問題回報</a></li>
       <li><a href="#credits">製作群</a></li>
     </ul>
-    <p class="site-footer__note">OneComme、OBS Studio 及各平台名稱為其所有者之商標。<br>© 2026 Advent Gifts</p>
+    <p class="site-footer__note">OneComme、OBS Studio 及各平台名稱為其所有者之商標。<br>© 2026 聖誕禮物開箱</p>
   </div>
 </footer>
 
 <a class="to-top" href="#top" aria-label="回到頂端">▲</a>
 
+<!-- 全畫面飄雪 -->
+<canvas class="snow-canvas" id="snow" aria-hidden="true"></canvas>
+
 <script src="js/config.js"></script>
 <script src="js/main.js"></script>
+<script src="js/snow.js"></script>
 </body>
 </html>

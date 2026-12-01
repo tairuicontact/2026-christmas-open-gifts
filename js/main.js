@@ -1,5 +1,5 @@
 /* =========================================================
-   聖誕倒數禮物盒 Advent Gifts — 網站互動
+   聖誕倒數禮物盒 Christmas Gifts — 網站互動
    ========================================================= */
 (() => {
   "use strict";
@@ -23,6 +23,13 @@
       // 還沒設定下載網址：先導到安裝區
       el.href = "#quickstart";
       el.removeAttribute("target");
+    } else {
+      // 其他連結（例如 Google 表單）還沒設定：顯示「準備中」，不能點
+      el.removeAttribute("href");
+      el.removeAttribute("target");
+      el.setAttribute("aria-disabled", "true");
+      el.classList.add("is-disabled");
+      if (el.dataset.pendingText) el.textContent = el.dataset.pendingText;
     }
   });
 
@@ -208,7 +215,28 @@
   const tplBtn = $("#copyTemplate");
   if (tplBtn) tplBtn.addEventListener("click", async () => flash(tplBtn, await copyText(SITE.reportTemplate || "")));
 
-  /* ---------- 9. 捲動進場動畫 ---------- */
+  /* ---------- 9. 配色切換：深藍（預設）⇄ 粉色 ---------- */
+  const themeBtn = $("#themeToggle");
+  if (themeBtn) {
+    const root = document.documentElement;
+    const render = () => {
+      const pink = root.dataset.theme === "pink";
+      // 按鈕顯示「按下去會換成什麼」
+      themeBtn.innerHTML = pink
+        ? '<span aria-hidden="true">🌙</span> 深藍'
+        : '<span aria-hidden="true">🌸</span> 粉色';
+      themeBtn.setAttribute("aria-label", pink ? "切換成深藍配色" : "切換成粉色配色");
+    };
+    themeBtn.addEventListener("click", () => {
+      const toPink = root.dataset.theme !== "pink";
+      if (toPink) root.dataset.theme = "pink"; else delete root.dataset.theme;
+      try { localStorage.setItem("theme", toPink ? "pink" : "navy"); } catch {}
+      render();
+    });
+    render();
+  }
+
+  /* ---------- 10. 捲動進場動畫 ---------- */
   if (!reduceMotion && "IntersectionObserver" in window) {
     const targets = $$(".section__head, .card, .step, .faq__item");
     targets.forEach((el) => el.classList.add("reveal"));

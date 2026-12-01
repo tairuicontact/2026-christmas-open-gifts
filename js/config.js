@@ -12,9 +12,9 @@ window.SITE = {
   downloadUrl: "",
 
   // 問題回報
-  email: "",          // 例：hello@example.com
-  formUrl: "",        // Google 表單網址
-  mailSubject: "【Advent Gifts】問題回報",
+  email: "tairui.contact@gmail.com",
+  formUrl: "",        // Google 表單網址（留空 = 不顯示表單按鈕）
+  mailSubject: "【Christmas Gifts】問題回報",
 
   // 回報範本（「複製回報範本」按鈕和 Email 內文會用這段）
   reportTemplate: [
