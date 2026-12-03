@@ -257,6 +257,8 @@ mark.todo::before { content: "✎ "; color: var(--red); font-size: .85em; }
 .section__desc { color: var(--on-bg-soft); margin: 0; }
 .subhead { font-size: 1.3rem; }
 .note { opacity: .75; font-size: .92rem; }
+.note-list { opacity: .75; font-size: .92rem; margin: .2em 0 1em; padding-left: 1.2em; }
+.note-list li { margin-bottom: .2em; }
 .tip {
   color: var(--ink);
   background: var(--gold-soft);
@@ -553,6 +555,12 @@ img[data-optional].is-missing { display: none; }
 .btn-list > div:last-child { border-bottom: 0; padding-bottom: 0; }
 .btn-list dt { font-family: var(--font-hand); font-weight: 700; }
 .btn-list dd { margin: 0; color: var(--ink-soft); }
+.prose ol { padding-left: 1.4em; }
+.prose ol li { margin-bottom: .4em; }
+.prose .btn-list { margin-bottom: 1em; }
+.prose .btn-list:last-child { margin-bottom: 0; }
+.update { max-width: 860px; margin: 0 auto; }
+@media (max-width: 560px) { .btn-list > div { grid-template-columns: 1fr; gap: 2px; } }
 
 @media (max-width: 860px) {
   .tabs__panel { grid-template-columns: 1fr; }
@@ -612,6 +620,8 @@ img[data-optional].is-missing { display: none; }
 .terms__extra ul { margin: 0; }
 .terms__extra li { margin-bottom: .3em; }
 .terms__about { background: #eef3f6; }
+.terms__legal ol { margin: 0; padding-left: 1.5em; font-size: .95rem; }
+.terms__legal li { margin-bottom: .45em; line-height: 1.75; }
 .terms__love { background: #fdf0e6; }
 .terms__updated { text-align: right; font-size: .9rem; color: var(--on-bg-soft); margin: 0; }
 @media (max-width: 680px) { .terms { grid-template-columns: 1fr; } }
@@ -712,3 +722,9 @@ img[data-optional].is-missing { display: none; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .reveal { opacity: 1; translate: none; }
 }
+
+/* 致謝（預設 hidden，有需要時打開） */
+.thanks { max-width: 720px; margin: 40px auto 0; text-align: center; }
+.thanks__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.thanks__what { color: var(--ink-soft); margin-right: .8em; font-size: .92rem; }
+.table--compact th:first-child, .table--compact td:first-child { white-space: nowrap; }

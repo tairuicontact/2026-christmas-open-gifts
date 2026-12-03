@@ -110,7 +110,7 @@
           </video>
         </figure>
         <h3 class="feature__title"><span class="feature__icon" aria-hidden="true">💬</span>留言「戳」就能累積</h3>
-        <p>觀眾留言含有「戳、poke、🎁、拆」就算一次，關鍵字可以自己改。預設每人每個盒子只算一次，不怕洗版。</p>
+        <p>觀眾留言含有「戳、poke、拆」就算一次，關鍵字可以自己改。預設每人每個盒子只算一次，不怕洗版。</p>
       </article>
 
       <article class="card feature">
@@ -121,7 +121,7 @@
           </video>
         </figure>
         <h3 class="feature__title"><span class="feature__icon" aria-hidden="true">🎁</span>人數到了就開箱</h3>
-        <p>戳的人越多盒子晃得越厲害，達標後盒蓋飛走、彩帶灑出，再跳出今天的禮物卡片。</p>
+        <p>戳的人越多盒子晃得越厲害，達標後盒蓋飛走、彩帶灑出。主播按下揭曉，今天的禮物卡片就會出現（也可以設定成自動跳出）。</p>
       </article>
 
       <article class="card feature">
@@ -132,7 +132,7 @@
           </video>
         </figure>
         <h3 class="feature__title"><span class="feature__icon" aria-hidden="true">🔑</span>金鑰匙</h3>
-        <p>YouTube SC、新會員，Twitch Bits、訂閱，可以設定成「加 N 戳」或「直接打開」。</p>
+        <p>YouTube SC・貼圖、新會員・贈送會員，Twitch Bits・訂閱・贈訂，可以設定成「直接達標」「每次加 N 戳」或「依金額換算成戳數」。</p>
       </article>
 
       <article class="card feature">
@@ -140,7 +140,7 @@
           <img src="assets/img/screens/feat-console.png" alt="直播控制台畫面" loading="lazy">
         </figure>
         <h3 class="feature__title"><span class="feature__icon" aria-hidden="true">🎛️</span>直播控制台</h3>
-        <p>封印、手動開啟、今天跳過、一鍵隱藏。可以放進 OBS 停駐視窗，直播中隨時操作。</p>
+        <p>開台檢查、封印、手動開啟、今天跳過、一鍵隱藏。可以放進 OBS 停駐視窗，直播中隨時操作；開箱進度也會自動備份。</p>
       </article>
 
       <article class="card feature">
@@ -156,7 +156,7 @@
           <img src="assets/img/screens/feat-memorial.png" alt="用參與者名字畫成的聖誕樹紀念圖" loading="lazy">
         </figure>
         <h3 class="feature__title"><span class="feature__icon" aria-hidden="true">🎄</span>完結紀念圖</h3>
-        <p>用來參加的觀眾名字畫成一整棵聖誕樹，可以下載 3072×4096 的高解析圖。</p>
+        <p>用來參加的觀眾名字畫成一整棵聖誕樹，可以下載 3072×4096 的高解析圖，也能匯出參與名單 CSV。</p>
       </article>
     </div>
   </div>
@@ -200,13 +200,13 @@
             <tr><th scope="col">平台</th><th scope="col">留言戳</th><th scope="col">金鑰匙</th></tr>
           </thead>
           <tbody>
-            <tr><th scope="row">YouTube</th><td class="yes">◎</td><td class="yes">◎ SC・新會員</td></tr>
-            <tr><th scope="row">Twitch</th><td class="yes">◎</td><td class="yes">◎ Bits・訂閱</td></tr>
+            <tr><th scope="row">YouTube</th><td class="yes">◎</td><td class="yes">◎ SC・貼圖・Jewels・新會員・贈送會員</td></tr>
+            <tr><th scope="row">Twitch</th><td class="yes">◎</td><td class="yes">◎ Bits・訂閱・贈訂</td></tr>
             <tr><th scope="row">TwitCasting・niconico 等</th><td class="yes">◎</td><td class="partial">△ 只有付費禮物（金額大於 0）</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="note">只要 OneComme 收得到留言的平台，「戳」都能用。</p>
+      <p class="note">只要 OneComme 收得到留言的平台，「戳」都能用。金鑰匙只計算平台本身的付費方式，第三方斗內系統（例如綠界、歐付寶、Streamlabs）無法計算。</p>
     </div>
 
     <!-- 快速上手 -->
@@ -225,7 +225,11 @@
             <code>%APPDATA%\onecomme\plugins\</code>
             <button class="copy-btn" type="button" data-copy="%APPDATA%\onecomme\plugins\">複製</button>
           </div>
-          <p class="note">在檔案總管的網址列貼上這段就能直接打開。</p>
+          <p class="note">打開這個資料夾的方法（二選一）：</p>
+          <ul class="note-list">
+            <li>把上面這段貼到檔案總管的網址列</li>
+            <li>OneComme 右上角「…」→「擴充功能」→ 右上角「擴充功能」→「開啟檔案夾」</li>
+          </ul>
           <a class="btn btn--red" data-config-href="downloadUrl" href="#">⬇ 下載插件 <span data-config-text="version">v1.0</span></a>
         </div>
         <figure class="media media--tape" style="--ar: 16 / 10" data-label="step1-plugin-folder.png（資料夾放置位置）">
@@ -276,7 +280,7 @@
         <div class="step__body">
           <span class="step__num" aria-hidden="true">4</span>
           <h3>打開設定頁，確認已連線</h3>
-          <p>用瀏覽器打開設定頁，左上角出現「✅ 已連線 OneComme」就完成了。</p>
+          <p>用瀏覽器打開設定頁，左上角出現「已連線 OneComme」就完成了。</p>
           <div class="copy-line">
             <code>http://localhost:11180/plugins/onecomme-advent-gifts/settings.html</code>
             <button class="copy-btn" type="button" data-copy="http://localhost:11180/plugins/onecomme-advent-gifts/settings.html">複製</button>
@@ -288,6 +292,38 @@
         </figure>
       </li>
     </ol>
+
+    <!-- 更新插件 -->
+    <header class="section__head section__head--sub" id="update">
+      <p class="section__kicker">Update</p>
+      <h2 class="section__title">更新插件</h2>
+      <p class="section__desc">設定、禮物內容和開箱進度都存在插件資料夾裡。更新時<strong>只覆蓋程式檔，不要刪掉整個資料夾</strong>。</p>
+    </header>
+
+    <div class="card update">
+      <div class="prose">
+        <h3>這三個是你的資料，不要刪</h3>
+        <dl class="btn-list">
+          <div><dt><code>state.json</code></dt><dd>設定、禮物內容、開箱進度</dd></div>
+          <div><dt><code>uploads/</code></dt><dd>你上傳的圖片、影片、音效</dd></div>
+          <div><dt><code>data/</code></dt><dd>參與名單、開箱進度備份、活動封存檔</dd></div>
+        </dl>
+
+        <h3>更新步驟</h3>
+        <ol>
+          <li><strong>先備份</strong>：把整個 <code>onecomme-advent-gifts</code> 資料夾複製一份到桌面（最保險），或至少複製上面三個。</li>
+          <li><strong>關掉 OneComme</strong>。</li>
+          <li>解壓縮新版，把裡面的檔案<strong>複製到原本的 <code>onecomme-advent-gifts</code> 資料夾</strong>，遇到同名檔案選「取代」。</li>
+          <li><strong>重新打開 OneComme</strong>，OBS 的兩個瀏覽器來源各按一次「重新整理」。</li>
+          <li>打開設定頁，確認標題旁的版本號，再看一下控制台的「開台檢查」，禮物內容和進度都還在就完成了。</li>
+        </ol>
+
+        <h3>換電腦</h3>
+        <p>在新電腦照「3 分鐘快速上手」裝好插件後，關掉 OneComme，把舊電腦的 <code>state.json</code>、<code>uploads/</code>、<code>data/</code> 複製到新電腦的插件資料夾取代，再打開 OneComme。</p>
+
+        <p class="tip"><strong>活動期間</strong>（第 1 天到最後一天）建議不要更新，除非是為了修正正在遇到的問題。</p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -297,17 +333,18 @@
     <header class="section__head">
       <p class="section__kicker">Settings</p>
       <h2 class="section__title">細節設定教學</h2>
-      <p class="section__desc">改完記得按設定頁右上角的「💾 儲存設定」（或 Ctrl+S），OBS 畫面 1 秒內會自動更新。</p>
+      <p class="section__desc">改完記得按設定頁右上角的「儲存設定」（或 Ctrl+S），OBS 畫面 1 秒內會自動更新。</p>
     </header>
 
     <div class="tabs" data-tabs>
       <div class="tabs__list" role="tablist" aria-label="設定分類">
         <button role="tab" id="tab-basic" aria-controls="panel-basic" aria-selected="true">基本設定</button>
         <button role="tab" id="tab-key" aria-controls="panel-key" aria-selected="false" tabindex="-1">金鑰匙</button>
-        <button role="tab" id="tab-open" aria-controls="panel-open" aria-selected="false" tabindex="-1">開箱方式</button>
+        <button role="tab" id="tab-open" aria-controls="panel-open" aria-selected="false" tabindex="-1">卡片・音效</button>
         <button role="tab" id="tab-gift" aria-controls="panel-gift" aria-selected="false" tabindex="-1">禮物內容</button>
         <button role="tab" id="tab-console" aria-controls="panel-console" aria-selected="false" tabindex="-1">直播控制台</button>
         <button role="tab" id="tab-preview" aria-controls="panel-preview" aria-selected="false" tabindex="-1">預覽</button>
+        <button role="tab" id="tab-backup" aria-controls="panel-backup" aria-selected="false" tabindex="-1">備份・重置</button>
       </div>
 
       <div class="card tabs__panel" role="tabpanel" id="panel-basic" aria-labelledby="tab-basic">
@@ -315,19 +352,21 @@
           <img src="assets/img/screens/settings-basic.png" alt="基本設定畫面" loading="lazy">
         </figure>
         <div class="prose">
-          <h3>日期</h3>
-          <p>預設是 12/20～12/24。改「第 1 天日期」，後面 4 天會自動往後排，也可以每天個別改。</p>
-          <h3>測試模式</h3>
-          <p>勾選後可以假裝今天是排程中的某一天，12 月前就能完整測試。<strong>正式直播前記得取消。</strong></p>
+          <h3>日期與換日</h3>
+          <ul>
+            <li>預設 12/20～12/24。改「第 1 天日期」，後面會自動往後排，也可以每天個別改。</li>
+            <li>以電腦時間的<strong>午夜 12 點</strong>換日。已經有人戳、還沒達標的禮物，過了午夜會繼續累積。</li>
+            <li>錯過的禮物不會作廢，可以選「照順序先補錯過的」（預設）或「先開今天的」。</li>
+          </ul>
           <h3>關鍵字與計算方式</h3>
           <ul>
-            <li>預設 <code>戳, poke, 🎁, 拆</code>，留言「包含」任一個就算。</li>
-            <li><strong>每人每個盒子 1 次</strong>（推薦）或<strong>冷卻模式</strong>（同一人隔 N 秒可再戳）。</li>
+            <li>預設 <code>戳, poke, 拆</code>，留言「包含」任一個就算。</li>
+            <li>計算方式三選一：<strong>每人每個盒子 1 次</strong>（推薦）、<strong>冷卻模式</strong>（同一人隔 N 秒可再戳）、<strong>每則都算</strong>。</li>
           </ul>
           <h3>門檻</h3>
           <p>預設 10 戳，每個盒子可以單獨指定。沒達標也能手動開啟。</p>
           <h3>排除名單</h3>
-          <p>主播自己、常見機器人（Nightbot、StreamElements…）預設不算，也可以用帳號 ID 個別排除。</p>
+          <p>主播自己、常見機器人、OneComme 的測試留言預設不算，也可以用帳號 ID 個別排除。</p>
         </div>
       </div>
 
@@ -337,32 +376,40 @@
         </figure>
         <div class="prose">
           <h3>付費互動變成金鑰匙</h3>
-          <p>SC、新會員、Bits、訂閱，可以各自設定：</p>
+          <p>可以勾選要算哪幾種付費（Super Chat・貼圖、會員、Bits・訂閱），效果三選一：</p>
           <ul>
-            <li><strong>加 N 戳</strong>：幫今天的盒子推一把</li>
-            <li><strong>直接打開</strong>：一把鑰匙立刻開箱</li>
+            <li><strong>每次付費加 N 戳</strong>（預設 5 戳）</li>
+            <li><strong>直接達標</strong>：之後照「開箱方式」打開</li>
+            <li><strong>依金額換算</strong>：預設每 NT$30 算 1 戳，一份會員 / 訂閱約 NT$150</li>
           </ul>
-          <h3>封印中、跳過時的付費</h3>
-          <p>預設會記進參與名單，但不加戳、不播動畫。</p>
+          <p class="note">依金額換算是大概值：不滿 1 戳的金額會留著跟下一筆一起算，盒子打開後歸零。</p>
+          <h3>只接受付費開箱</h3>
+          <p>勾選後聊天室關鍵字不算，只有付費會加戳。</p>
+          <h3>小提醒</h3>
+          <ul>
+            <li>付費不佔關鍵字名額，送過金鑰匙的人留言還是能再戳一次。</li>
+            <li>封印、跳過時的付費會記進參與名單，但不加戳。</li>
+          </ul>
         </div>
       </div>
 
       <div class="card tabs__panel" role="tabpanel" id="panel-open" aria-labelledby="tab-open" hidden>
-        <figure class="media" style="--ar: 16 / 10" data-label="settings-open.webm 或 .png（盒子等主播打開）">
-          <img src="assets/img/screens/settings-open.png" alt="開箱方式設定畫面" loading="lazy">
+        <figure class="media" style="--ar: 16 / 10" data-label="settings-open.png（開箱卡片與音效）">
+          <img src="assets/img/screens/settings-open.png" alt="開箱卡片與音效設定畫面" loading="lazy">
         </figure>
         <div class="prose">
-          <h3>盒子什麼時候打開</h3>
+          <h3>盒子與卡片什麼時候出現</h3>
           <ul>
-            <li><strong>自動打開</strong>（預設）：達標就開</li>
-            <li><strong>等主播打開</strong>：盒子發亮跳動，顯示「✅ 達標！」，等你在控制台按下去</li>
+            <li>盒子：<strong>自動打開</strong>（預設），或<strong>等主播打開</strong>（發亮跳動，在控制台按下才開）</li>
+            <li>卡片：<strong>自動顯示</strong>，或<strong>等主播揭曉</strong>（預設，按下才出現）</li>
           </ul>
-          <h3>卡片什麼時候出現</h3>
-          <ul>
-            <li><strong>自動顯示</strong></li>
-            <li><strong>等主播揭曉</strong>（預設）：盒子上方浮一個 💌，按下才出現卡片</li>
-          </ul>
-          <p>以上是預設值，每一天都能另外設定。</p>
+          <p class="note">每一天都能另外設定。盒子等主播打開時，下一個禮物照樣累積，不會卡住。</p>
+          <h3>卡片停留時間</h3>
+          <p>預設 10 秒（3～120 秒）。有影片的卡片可以選「播完才收起來」（預設）或固定秒數，也能限制最多播幾秒。</p>
+          <h3>音效</h3>
+          <p>內建三種風格：經典鈴鐺、可愛 Q 版、魔法閃亮。開箱音效可以換成自己的檔案，也能每天指定不同的音效。</p>
+          <h3>聖誕樹畫面上的文字</h3>
+          <p>提示橫幅、進度（還要幾戳）、日期牌，預設都不顯示，需要時再打開。</p>
         </div>
       </div>
 
@@ -372,20 +419,27 @@
         </figure>
         <div class="prose">
           <h3>每一格對應一個盒子</h3>
-          <p>可以拖進圖片、GIF、WebP、SVG、透明 WebM，填標題和文字（小任務也寫這裡），設定解鎖日、需要人數、開箱音效。</p>
-          <h3>檔案建議大小</h3>
+          <p>放進圖片或影片，填標題和文字（小任務也寫這裡），設定解鎖日期、需要人數、開箱音效。</p>
+          <p class="note">標題建議 12 字、文字 30 字以內。不勾「使用這個盒子」的盒子只當裝飾，不參與開箱。</p>
+          <h3>可以用的檔案</h3>
           <div class="table-scroll">
             <table class="table table--compact">
-              <thead><tr><th scope="col">類型</th><th scope="col">建議</th></tr></thead>
+              <thead><tr><th scope="col">類型</th><th scope="col">格式</th><th scope="col">建議大小</th></tr></thead>
               <tbody>
-                <tr><td>PNG / WebP / SVG</td><td>長邊 ≤ 1024px、≤ 5MB</td></tr>
-                <tr><td>GIF</td><td>≤ 8MB</td></tr>
-                <tr><td>透明 WebM</td><td>≤ 15MB</td></tr>
-                <tr><td>音效 MP3 / WAV / OGG</td><td>≤ 2MB</td></tr>
+                <tr><td>圖片</td><td>PNG・JPG・WebP・SVG</td><td>長邊 1024px、5MB 以內</td></tr>
+                <tr><td>動圖</td><td>GIF</td><td>8MB 以內</td></tr>
+                <tr><td>影片</td><td>WebM・MP4</td><td>15MB 以內</td></tr>
+                <tr><td>音效</td><td>MP3・WAV・OGG・M4A</td><td>2MB 以內</td></tr>
               </tbody>
             </table>
           </div>
-          <p class="note">單檔上限 30MB。檔名會自動改成英數字。</p>
+          <ul class="note-list">
+            <li>想要透明背景的動畫，請用 WebM（VP9）；MP4 沒有透明背景。</li>
+            <li>超過建議大小還是能用，但直播時可能卡頓。上傳上限 200MB。</li>
+            <li>中文或有空白的檔名會自動改成英數字。</li>
+          </ul>
+          <h3>換掉的素材會被刪除</h3>
+          <p>換素材後按儲存，沒用到的舊檔會從 <code>uploads</code> 資料夾刪除，<strong>刪了就救不回來</strong>。原始檔請自己另外保留一份。</p>
         </div>
       </div>
 
@@ -394,15 +448,20 @@
           <img src="assets/img/screens/settings-console.png" alt="直播控制台按鈕" loading="lazy">
         </figure>
         <div class="prose">
+          <h3>開台檢查</h3>
+          <p>控制台最上面會提醒 OBS 來源有沒有連上、有沒有忘記儲存、是不是還在封印或測試模式、今天的素材讀不讀得到等。只是提醒，不會擋住任何操作。</p>
+          <h3>按鈕</h3>
           <dl class="btn-list">
-            <div><dt>⏳ 待處理</dt><dd>等你打開的盒子、等你揭曉的卡片都列在這裡</dd></div>
-            <div><dt>🔒 封印</dt><dd>連動、唱歌、重要劇情時按下，戳了也不算</dd></div>
-            <div><dt>🎁 手動開啟</dt><dd>一鍵打開今天的盒子</dd></div>
-            <div><dt>⏭ 今天跳過</dt><dd>這場不拆，下一場直播自動補開</dd></div>
-            <div><dt>👁 隱藏</dt><dd>整個插件從畫面淡出</dd></div>
+            <div><dt>待處理</dt><dd>等你打開的盒子、等你揭曉的卡片</dd></div>
+            <div><dt>封印 / 解除</dt><dd>連動、唱歌時按下，戳了也不算</dd></div>
+            <div><dt>手動開啟</dt><dd>一鍵打開今天的盒子</dd></div>
+            <div><dt>今天跳過</dt><dd>先不拆，戳了也不算。跨日也維持，按「取消跳過」或手動開啟才恢復</dd></div>
+            <div><dt>隱藏 / 顯示</dt><dd>整個插件從畫面淡出</dd></div>
             <div><dt>+1 戳</dt><dd>主播自己幫忙推一把</dd></div>
-            <div><dt>🧪 測試工具</dt><dd>模擬觀眾戳、SC、新會員、Bits</dd></div>
           </dl>
+          <h3>測試模式</h3>
+          <p>在「測試工具」勾選「開啟測試模式」，選假裝今天是哪一天，再用模擬按鈕測試戳、SC、會員、Bits。測試資料和正式進度分開，關掉後自動清掉。</p>
+          <p class="note">測試中聖誕樹右上角會顯示「測試中」，<strong>觀眾也看得到，正式直播前記得關掉。</strong></p>
         </div>
       </div>
 
@@ -417,7 +476,30 @@
           <h3>設定頁預覽</h3>
           <p>只在設定頁裡播放，OBS 畫面不會動。改圖、改字時快速看效果。</p>
           <h3>OBS 預覽</h3>
-          <p>直接在 OBS 畫面播放，<strong>直播中觀眾也會看到</strong>。適合開台前確認位置和音量。</p>
+          <p>直接在 OBS 畫面播放，<strong>直播中觀眾也會看到</strong>。適合開台前確認位置和音量。卡片會標示「預覽」，不會改到開箱進度。</p>
+        </div>
+      </div>
+
+      <div class="card tabs__panel" role="tabpanel" id="panel-backup" aria-labelledby="tab-backup" hidden>
+        <figure class="media" style="--ar: 16 / 10" data-label="settings-backup.png（開箱進度備份・重置）">
+          <img src="assets/img/screens/settings-backup.png" alt="開箱進度備份與重置畫面" loading="lazy">
+        </figure>
+        <div class="prose">
+          <h3>開箱進度備份</h3>
+          <ul>
+            <li>每天自動備份一份，保留 14 天；重置、還原之前也會自動備份。</li>
+            <li>按「立即備份」可以自己留一份，每份都能下載或還原。</li>
+            <li>還原只換掉開箱進度，設定和參與名單不會變。</li>
+          </ul>
+          <h3>重置</h3>
+          <p>在控制台下方，點開才會出現，每個按鈕都寫明會清掉、會保留什麼。</p>
+          <dl class="btn-list">
+            <div><dt>重置某一天</dt><dd>那一天的進度歸零</dd></div>
+            <div><dt>全部歸零</dt><dd>所有進度歸零，設定保留</dd></div>
+            <div><dt>清除參與名單</dt><dd>清掉紀念圖用的名字（會先備份）</dd></div>
+            <div><dt>恢復預設設定</dt><dd>設定和禮物內容回到預設，進度保留</dd></div>
+            <div><dt>活動結束</dt><dd>把這次活動封存起來，全部回到預設，準備下一次</dd></div>
+          </dl>
         </div>
       </div>
     </div>
@@ -446,10 +528,12 @@
         <div class="faq__body">
           <p>依序檢查：</p>
           <ul>
-            <li>是不是按了「🔒 封印」或「⏭ 今天跳過」</li>
-            <li>今天有沒有已解鎖的盒子（看日期設定、測試模式是否還勾著）</li>
-            <li>同一個人是不是已經戳過（每人每盒只算一次）</li>
+            <li>是不是按了「封印」或「今天跳過」（控制台最上面的「開台檢查」會提醒）</li>
+            <li>是不是勾了「只接受付費開箱」：這時聊天室關鍵字不算</li>
+            <li>今天有沒有已解鎖的盒子（看日期設定、測試模式是否還開著）</li>
+            <li>同一個人是不是已經戳過（預設每人每個盒子只算一次）</li>
             <li>對方是不是在排除名單裡</li>
+            <li>如果是用 OneComme 內建的留言測試：測試留言在正式模式預設不算，請開測試模式再試，或在排除名單取消勾選</li>
           </ul>
         </div>
       </details>
@@ -457,7 +541,7 @@
       <details name="faq" class="faq__item">
         <summary>12 月還沒到，可以先測試嗎？</summary>
         <div class="faq__body">
-          <p>可以。設定頁勾選「測試模式」，選排程中的某一天，再用「🧪 測試工具」模擬觀眾戳。測完記得按「全部進度歸零」並取消測試模式。</p>
+          <p>可以。在控制台的「測試工具」勾選「開啟測試模式」，選假裝今天是哪一天，再用模擬按鈕模擬觀眾戳。測試模式使用獨立的測試資料，不會影響正式進度；測完把測試模式關掉，測試資料就會自動清掉。</p>
         </div>
       </details>
 
@@ -471,14 +555,42 @@
       <details name="faq" class="faq__item">
         <summary>更新插件會不會把設定和進度弄不見？</summary>
         <div class="faq__body">
-          <p>只要<strong>不要刪掉整個資料夾</strong>就不會。更新時只覆蓋程式檔，保留 <code>state.json</code>、<code>uploads/</code>、<code>data/</code> 這三個。換電腦時也是複製這三個過去。</p>
+          <p>只要<strong>不要刪掉整個資料夾</strong>就不會。更新時只覆蓋程式檔，保留 <code>state.json</code>、<code>uploads/</code>、<code>data/</code> 這三個。詳細步驟請看<a href="#update">更新插件</a>。</p>
+        </div>
+      </details>
+
+      <details name="faq" class="faq__item">
+        <summary>開箱進度不對、不小心重置了</summary>
+        <div class="faq__body">
+          <p>到設定頁的「開箱進度備份」，從列表選一份備份按「還原」。插件每天會自動備份，重置之前也會自動留一份。還原只換掉開箱進度，設定和參與名單不會變。</p>
+        </div>
+      </details>
+
+      <details name="faq" class="faq__item">
+        <summary>綠界、歐付寶、Streamlabs 的斗內可以當金鑰匙嗎？</summary>
+        <div class="faq__body">
+          <p>不行。金鑰匙只計算 YouTube、Twitch 等平台本身的付費（Super Chat、會員、Bits、訂閱等），第三方斗內系統無法計算。</p>
+        </div>
+      </details>
+
+      <details name="faq" class="faq__item">
+        <summary>某一天沒開台，那天的禮物怎麼辦？</summary>
+        <div class="faq__body">
+          <p>不會作廢。下次開台會接著開，順序可以在基本設定選「照順序先補錯過的」或「先開今天的，再補錯過的」。不想開某一天的禮物時，可以在禮物內容取消勾選「使用這個盒子」，或在控制台按「今天跳過」。</p>
         </div>
       </details>
 
       <details name="faq" class="faq__item">
         <summary>上傳檔案失敗</summary>
         <div class="faq__body">
-          <p>OBS 停駐視窗有時不支援拖曳，請改用 Chrome 或 Edge 打開設定頁。還是不行的話，把檔案直接複製到 <code>onecomme-advent-gifts\uploads\</code>，再在路徑欄位填 <code>uploads/檔名.png</code>。</p>
+          <p>OBS 停駐視窗有時不支援拖曳，請改用 Chrome 或 Edge 打開設定頁。還是不行，或檔案超過 200MB 時：在那一格按「開啟 uploads 資料夾」，把檔案複製進去，再按「從資料夾選擇」選取。</p>
+        </div>
+      </details>
+
+      <details name="faq" class="faq__item">
+        <summary>盒子打開了，卡片卻沒有跳出來</summary>
+        <div class="faq__body">
+          <p>通常是素材讀不到。這時卡片會改成等主播揭曉，控制台的「待處理」會提醒。確認檔案還在、OBS 的卡片來源有開著，素材讀好後再按「揭曉卡片」；急的話可以選「只用文字揭曉」。</p>
         </div>
       </details>
 
@@ -493,6 +605,20 @@
         <summary>聖誕樹畫面可以客製嗎？</summary>
         <div class="faq__body">
           <p>可以！聖誕樹畫面有客製需求，歡迎找繪師兔棲TOSUI洽談，聯絡方式在下方的<a href="#credits">製作群</a>。</p>
+        </div>
+      </details>
+
+      <details name="faq" class="faq__item">
+        <summary>可以上傳有版權的音樂、圖片或影片嗎？</summary>
+        <div class="faq__body">
+          <p>素材的權利需要由使用者自己確認。使用沒有授權的音樂或影片，直播或存檔可能被平台靜音、下架，相關責任由使用者自行負擔，詳見<a href="#disclaimer">免責聲明</a>。建議使用自己有權利使用、或標明可以在直播中使用的素材。</p>
+        </div>
+      </details>
+
+      <details name="faq" class="faq__item">
+        <summary>參與名單和紀念圖會上傳到哪裡嗎？</summary>
+        <div class="faq__body">
+          <p>不會。參與名單只存在你電腦上的插件 <code>data</code> 資料夾，紀念圖也是在你的電腦上產生。紀念圖和匯出的 CSV 會有觀眾的名字，公開前請先確認裡面沒有不該出現的名字（測試帳號、機器人、不想被公開的觀眾），可以在設定頁個別排除。</p>
         </div>
       </details>
 
@@ -522,7 +648,7 @@
           <li>在個人直播中使用（含已開啟收益的頻道）</li>
           <li>把直播剪成精華、上傳影片檔案</li>
           <li>換上自己準備的禮物圖片、影片、音效
-            <small class="terms__sub">※ 自行準備的素材，版權與本插件製作者無關，製作者也不負任何責任</small>
+            <small class="terms__sub">※ 素材的權利請自行確認，詳見下方免責聲明</small>
           </li>
           <li>調整位置、大小等各項設定</li>
         </ul>
@@ -544,10 +670,21 @@
       <h3>其他</h3>
       <ul>
         <li>企業勢、團體在直播中使用，不需要事先聯絡；若想在直播以外的地方使用，請先<a href="#contact">聯絡我們</a>。</li>
-        <li>本插件為免費釋出。使用中遇到的任何損失（例如參與人員紀錄不準確等），製作者不負任何責任。</li>
         <li>有不確定、模糊的地方，請先和我們聯絡確認。</li>
         <li>條款可能會更新，以本頁最新內容為準。</li>
       </ul>
+    </div>
+
+    <div class="card terms__extra terms__legal" id="disclaimer">
+      <h3>免責聲明</h3>
+      <ol>
+        <li>本插件為免費提供，依現狀提供使用，製作者不保證其功能完全無誤、不會中斷，或符合使用者的特定需求。</li>
+        <li>使用者自行放入本插件的圖片、影片、音樂、音效、文字等素材（以下稱「使用者素材」），其著作權、肖像權及其他相關權利，應由使用者自行確認已取得合法授權。</li>
+        <li>因使用者素材所產生的一切爭議、侵權主張及平台處分（包括但不限於直播或影片被靜音、下架、限制收益、帳號處分），均由使用者自行負責，與本插件製作者無關。</li>
+        <li>因使用或無法使用本插件所造成的任何直接或間接損失（包括但不限於資料遺失、參與名單紀錄不準確、直播中斷），製作者不負賠償責任。</li>
+        <li>本插件需搭配 OneComme、OBS Studio 及各直播平台運作。上述軟體或平台變更規格而造成的功能異常，製作者不保證能夠修正。</li>
+        <li>下載、安裝或使用本插件，即視為已閱讀並同意本使用條款及免責聲明。</li>
+      </ol>
     </div>
 
     <div class="card terms__extra terms__about">
@@ -640,6 +777,14 @@
         </ul>
       </li>
     </ul>
+
+    <!-- 致謝：demo 素材有用到其他人的作品時，把下面 hidden 拿掉，照格式新增 <li> -->
+    <div class="card thanks" id="thanks" hidden>
+      <h3 class="subhead">特別致謝</h3>
+      <ul class="thanks__list">
+        <li><span class="thanks__what">示範音效</span><a href="#" target="_blank" rel="noopener">作者名稱</a></li>
+      </ul>
+    </div>
   </div>
 </section>
 
