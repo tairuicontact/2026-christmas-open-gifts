@@ -13,7 +13,7 @@ window.SITE = {
 
   // 問題回報
   email: "tairui.contact@gmail.com",
-  formUrl: "",        // Google 表單網址（留空 = 不顯示表單按鈕）
+  formUrl: "https://forms.gle/FZwd8nA3mKY7JXL88",  // Google 表單網址（留空 = 按鈕顯示「準備中」）
   mailSubject: "【Christmas Gifts】問題回報",
 
   // 回報範本（「複製回報範本」按鈕和 Email 內文會用這段）

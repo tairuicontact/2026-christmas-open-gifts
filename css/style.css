@@ -390,7 +390,7 @@ img[data-optional].is-missing { display: none; }
   font-size: .9rem; padding: .15em .8em; color: var(--ink);
   border: 2px solid var(--ink); border-radius: 999px; background: var(--card);
 }
-.hero__visual { position: relative; max-width: 440px; justify-self: center; width: 100%; }
+.hero__visual { position: relative; max-width: 600px; justify-self: center; width: 100%; }
 .hero__visual .media { transform: rotate(1.5deg); }
 .hero__mascot {
   position: absolute; left: -18%; bottom: -6%;
@@ -421,7 +421,7 @@ img[data-optional].is-missing { display: none; }
   .hero { padding: 40px 0 72px; }
   .hero__inner { grid-template-columns: 1fr; gap: 40px; text-align: center; }
   .hero__actions, .hero__meta { justify-content: center; }
-  .hero__visual { max-width: 340px; }
+  .hero__visual { max-width: 560px; }
   .hero__mascot { left: -10%; width: 38%; }
 }
 
