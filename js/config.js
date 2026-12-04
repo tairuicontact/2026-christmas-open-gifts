@@ -9,11 +9,11 @@ window.SITE = {
   // 下載連結
   // GitHub Release 每次發版都把 zip 取同一個檔名，這個網址就會永遠指向最新版：
   // https://github.com/<帳號>/<repo>/releases/latest/download/onecomme-advent-gifts.zip
-  downloadUrl: "",
+  downloadUrl: "https://github.com/tairuicontact/2026-christmas-open-gifts/releases/latest/download/onecomme-advent-gifts.zip",
 
   // 問題回報
   email: "tairui.contact@gmail.com",
-  formUrl: "https://forms.gle/FZwd8nA3mKY7JXL88",  // Google 表單網址（留空 = 按鈕顯示「準備中」）
+  formUrl: "https://forms.gle/FZwd8nA3mKY7JXL88",
   mailSubject: "【Christmas Gifts】問題回報",
 
   // 回報範本（「複製回報範本」按鈕和 Email 內文會用這段）
